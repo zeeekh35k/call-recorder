@@ -1,0 +1,9 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/kitsumed/ShizuCallRecorder (GPL-3.0)
+- Changes: renamed application/package identifiers to com.zeeekh35k.callrecorder (call-recorder),
+  replaced author / repository references, rewrote README, added docs landing page,
+  removed upstream CI and fastlane metadata.
+- Upstream LICENSE is retained (GPL-3.0).

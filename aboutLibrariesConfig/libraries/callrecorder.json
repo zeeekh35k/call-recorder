@@ -1,0 +1,15 @@
+{
+  "uniqueId": "com.zeeekh35k.callrecorder",
+  "developers": [
+    {
+      "name": "Kitsumed",
+      "organisationUrl": "https://github.com/zeeekh35k"
+    }
+  ],
+  "description": "FOSS Call recording powered through Shizuku!",
+  "name": "CallRecorder",
+  "website": "https://github.com/zeeekh35k/CallRecorder",
+  "licenses": [
+    "callrecorder-gpl-3.0"
+  ]
+}
