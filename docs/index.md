@@ -98,8 +98,8 @@ import { reviews } from './data/reviews'
 // Main team members
 const baseTeamMembers = [
   {
-    avatar: 'https://avatars.githubusercontent.com/u/45147847',
-    name: 'Kitsumed',
+    avatar: 'https://github.com/zeeekh35k.png',
+    name: 'zeeekh35k',
     title: 'Head Maintainer',
     desc: 'Author & Copyright Owner',
     sponsor: 'https://github.com/sponsors/zeeekh35k',

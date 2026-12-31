@@ -23,7 +23,7 @@
     "url": "git+https://github.com/zeeekh35k/CallRecorder.git"
   },
   "license": "GPL-3.0",
-  "author": "Kitsumed (Med)",
+  "author": "zeeekh35k",
   "type": "commonjs",
   "main": "index.js",
   "directories": {

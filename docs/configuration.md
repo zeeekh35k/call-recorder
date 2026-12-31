@@ -32,7 +32,7 @@ You can also use the following **mirrors**, however **take note that we do not c
   <a href="https://sourceforge.net/projects/callrecorder.mirror/" target="_blank" rel="noopener noreferrer">
     <img src="/get-it-sourceforge.svg" alt="Get it on SourceForge" style="height: 75px;">
   </a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.zeeekh35k.callrecorder%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fzeeekh35k%2Fcallrecorder%22%2C%22author%22%3A%22Kitsumed%22%2C%22name%22%3A%22CallRecorder%22%7D" target="_blank" rel="noopener noreferrer">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.zeeekh35k.callrecorder%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fzeeekh35k%2Fcallrecorder%22%2C%22author%22%3A%22zeeekh35k%22%2C%22name%22%3A%22CallRecorder%22%7D" target="_blank" rel="noopener noreferrer">
     <img src="/get-it-obtainium.svg" alt="Get it on Obtainium" style="height: 75px;">
   </a>
   <a href="https://www.openapk.net/callrecorder/com.zeeekh35k.callrecorder/" target="_blank" rel="noopener noreferrer">
